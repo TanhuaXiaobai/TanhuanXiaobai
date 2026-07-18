@@ -20,16 +20,7 @@
   ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
 
   ---
-
-  ## 📊 GitHub 数据
-
-  <p>
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=你的用户名&show_icons=true&theme=transparent&hide_border=true&locale=cn" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=你的用户名&layout=compact&theme=transparent&hide_border=true&locale=cn" />
-  </p>
-
-  ---
-
+  
   ## ✨ 一句话
 
   > 代码不仅是工具，也是把想法变成现实的方式。
