@@ -34,15 +34,6 @@
 
 ---
 
-## 📊 GitHub 数据
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TanhuaXiaobai&show_icons=true&theme=transparent&hide_border=true&locale=cn" alt="GitHub 统计" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanhuaXiaobai&layout=compact&theme=transparent&hide_border=true&locale=cn" alt="常用语言" />
-</p>
-
----
-
 ## ✨ 我相信
 
 > 学历可以定义一条捷径，但不能定义一个人的生产力。
